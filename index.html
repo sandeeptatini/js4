@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let div = document.createElement('div');
+        let ul = document.createElement('ul');
+        div.appendChild(ul);
+        let li = document.createElement('li');
+        ul.appendChild(li);
+        li.innerText = 'Apple';
+        let li2 = document.createElement('li');
+        li2.innerText = 'Banana';
+        ul.appendChild(li2);
+        let li3 = document.createElement('li');
+        li3.innerText = 'Cherry';
+        ul.appendChild(li3);
+        let li4 = document.createElement('li');
+        li4.innerText = 'Date';
+        ul.appendChild(li4);
+        let li5 = document.createElement('li');
+        li5.innerText = 'Elderberry';
+        ul.appendChild(li5);
+        document.body.appendChild(div);
+        console.log(div);
+
+
+
+
+        let div1 = document.createElement('div');
+        let p1 = document.createElement('p');
+        div1.appendChild(p1);
+        p1.innerText = 'Hello, World!';
+        document.body.appendChild(div1);
+        console.log(div1);
+
+
+
+        let div2 = document.createElement('div');
+        let h1 = document.createElement('h1');
+        div2.appendChild(h1);
+        let p3 = document.createElement('p');
+        h1.appendChild(p3);
+        p3.innerText = 'Welcome to JavaScript!';
+        document.body.appendChild(div2);
+        console.log(div2);
+
+
+let table = document.createElement("table");
+let tr = document.createElement("tr");
+let data = ["Apple", "Banana", "Mango"];
+for(let i = 0; i < data.length; i++){
+    let td = document.createElement("td");
+    td.innerText = data[i];
+    tr.appendChild(td);
+}
+table.appendChild(tr);
+document.body.appendChild(table);
+
+let div4 = document.createElement('div');
+let button1 = document.createElement('button');
+let button2 = document.createElement('button');
+let button3 = document.createElement('button');
+let button4 = document.createElement('button');
+let button5 = document.createElement('button');
+button1.innerText = 'Button 1';
+button2.innerText = 'Button 2';
+button3.innerText = 'Button 3';
+button4.innerText = 'Button 4';
+button5.innerText = 'Button 5';
+div4.appendChild(button1);
+div4.appendChild(button2);
+div4.appendChild(button3);
+div4.appendChild(button4);
+div4.appendChild(button5);
+document.body.appendChild(div4);
+console.log(div4);
+</script>
+</body>
+</html>
